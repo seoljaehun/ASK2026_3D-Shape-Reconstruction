@@ -90,9 +90,13 @@ $$
 
 [ShapeNet Core](https://shapenet.org/) 데이터셋에 [Occupancy Networks](https://github.com/autonomousvision/occupancy_networks)의 전처리 프로토콜을 적용하였다. 각 3D 객체에 대해 24개 시점의 RGB 이미지와 카메라 파라미터, 3D 질의 좌표 및 이진 점유 레이블을 사용한다.
 
+<div align="center">
+
 | Train | Validation | Test |
 | :---: | :---: | :---: |
 | 35,024 | 4,378 | 4,381 |
+
+</div>
 
 <sub>기존 데이터 분할 기록 기준.</sub>
 
