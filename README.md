@@ -205,4 +205,4 @@ ASK2026_3D-Shape-Reconstruction/
 
 ## References
 
-- [Full reference list](Reference/참고문헌)
+- [Full reference list](Reference/reference)
